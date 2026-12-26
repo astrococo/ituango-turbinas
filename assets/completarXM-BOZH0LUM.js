@@ -1,0 +1,1 @@
+import"./index-CozYPXj7.js";function r(i){const a=(i||[]).map(t=>({dia:t.dia,tramos:t.calidadFuente&&t.calidadFuente.completadosXM||[]})).filter(t=>t.tramos.length);if(!a.length)return null;const n=a.flatMap(t=>t.tramos);return{dias:a.map(t=>t.dia),minutos:n.reduce((t,e)=>t+e.minutos,0),energia:n.reduce((t,e)=>t+e.energia,0)}}export{r as c};
